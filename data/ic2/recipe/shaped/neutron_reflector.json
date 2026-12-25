@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "TcT",
+    "cCc",
+    "TcT"
+  ],
+  "key": {
+    "c": {
+      "tag": "c:coal_dusts"
+    },
+    "C": {
+      "tag": "c:copper_plates"
+    },
+    "T": {
+      "tag": "c:tin_dusts"
+    }
+  },
+  "result": {
+    "id": "ic2:neutron_reflector"
+  }
+}

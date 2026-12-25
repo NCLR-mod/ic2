@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " A ",
+    "ABA",
+    " A "
+  ],
+  "key": {
+    "A": "ic2:carbon_rotor_blade",
+    "B": "ic2:steel_shaft"
+  },
+  "result": {
+    "id": "ic2:carbon_rotor"
+  }
+}

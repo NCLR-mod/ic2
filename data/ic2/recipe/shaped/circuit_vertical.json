@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "CRC",
+    "CIC",
+    "CRC"
+  ],
+  "key": {
+    "I": {
+      "tag": "c:iron_plates"
+    },
+    "R": "minecraft:redstone",
+    "C": "ic2:insulated_copper_cable"
+  },
+  "group": "circuit",
+  "result": {
+    "id": "ic2:circuit"
+  }
+}

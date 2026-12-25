@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "BB",
+    "SB",
+    "S "
+  ],
+  "key": {
+    "B": {
+      "tag": "c:bronze_ingots"
+    },
+    "S": "minecraft:stick"
+  },
+  "result": {
+    "id": "ic2:bronze_axe"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "T T",
+    " L ",
+    "T T"
+  ],
+  "key": {
+    "L": "minecraft:lever",
+    "T": "ic2:dense_tin_plate"
+  },
+  "group": "redstone_inverter_upgrade",
+  "result": {
+    "id": "ic2:redstone_inverter_upgrade",
+    "count": 9
+  }
+}

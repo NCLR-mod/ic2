@@ -1,0 +1,32 @@
+{
+  "template": "minecraft:stone",
+  "state_properties": {
+    "north": {
+      "type": "boolean"
+    },
+    "east": {
+      "type": "boolean"
+    },
+    "south": {
+      "type": "boolean"
+    },
+    "west": {
+      "type": "boolean"
+    },
+    "up": {
+      "type": "boolean"
+    },
+    "down": {
+      "type": "boolean"
+    }
+  },
+  "default_state": {
+    "north": "true",
+    "east": "true",
+    "south": "true",
+    "west": "true",
+    "up": "true",
+    "down": "true"
+  },
+  "item": true
+}

@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "CgC",
+    "gCg",
+    "cGc"
+  ],
+  "key": {
+    "G": "ic2:generator",
+    "C": {
+      "tag": "c:coal_dusts"
+    },
+    "g": "minecraft:glass",
+    "c": "ic2:circuit"
+  },
+  "result": {
+    "id": "ic2:solar_generator"
+  }
+}

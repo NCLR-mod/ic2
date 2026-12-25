@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "CCC",
+    "CSC",
+    "CCC"
+  ],
+  "key": {
+    "S": "ic2:heat_exchanger",
+    "C": {
+      "tag": "c:copper_plates"
+    }
+  },
+  "result": {
+    "id": "ic2:reactor_heat_exchanger"
+  }
+}

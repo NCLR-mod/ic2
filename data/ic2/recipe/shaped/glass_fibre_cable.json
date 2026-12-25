@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "GGG",
+    "DRD",
+    "GGG"
+  ],
+  "key": {
+    "G": "minecraft:glass",
+    "R": {
+      "tag": "c:silver_dusts"
+    },
+    "D": "ic2:energium_dust"
+  },
+  "result": {
+    "id": "ic2:glass_fibre_cable",
+    "count": 6
+  }
+}

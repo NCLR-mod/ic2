@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "RGR",
+    "GRG",
+    "RGR"
+  ],
+  "key": {
+    "R": "minecraft:redstone",
+    "G": {
+      "tag": "c:gold_dusts"
+    }
+  },
+  "hidden": true,
+  "result": {
+    "id": "minecraft:glowstone_dust"
+  }
+}

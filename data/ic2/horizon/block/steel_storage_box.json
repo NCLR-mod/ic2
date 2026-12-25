@@ -1,0 +1,5 @@
+{
+  "template": "minecraft:stone",
+  "item": true,
+  "menu": "ic2:storage_36"
+}

@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "RDR",
+    "DRD",
+    "RDR"
+  ],
+  "key": {
+    "D": {
+      "tag": "c:diamond_dusts"
+    },
+    "R": "minecraft:redstone"
+  },
+  "result": {
+    "id": "ic2:energium_dust",
+    "count": 9
+  }
+}

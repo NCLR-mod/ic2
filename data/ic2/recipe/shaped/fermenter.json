@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "III",
+    "CCC",
+    "IGI"
+  ],
+  "key": {
+    "C": "ic2:empty_cell",
+    "G": "ic2:heat_conductor",
+    "I": "ic2:iron_casing"
+  },
+  "consuming": true,
+  "result": {
+    "id": "ic2:fermenter"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "type": "ic2:macerator",
+  "ingredient": {
+    "tag": "c:lapis_plates"
+  },
+  "result": {
+    "item": "ic2:lapis_dust"
+  }
+}

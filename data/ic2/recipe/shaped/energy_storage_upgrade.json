@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "www",
+    "WBW",
+    "wEw"
+  ],
+  "key": {
+    "w": {
+      "tag": "minecraft:planks"
+    },
+    "W": "ic2:insulated_copper_cable",
+    "B": "ic2:re_battery",
+    "E": "ic2:circuit"
+  },
+  "result": {
+    "id": "ic2:energy_storage_upgrade"
+  }
+}

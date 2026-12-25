@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "PPP",
+    "sss",
+    "PPP"
+  ],
+  "key": {
+    "P": {
+      "tag": "c:iron_plates"
+    },
+    "s": "ic2:iron_fence"
+  },
+  "result": {
+    "id": "ic2:iron_scaffold",
+    "count": 16
+  }
+}

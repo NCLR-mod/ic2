@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "ic2:machine",
+    "minecraft:lever"
+  ],
+  "result": {
+    "id": "ic2:manual_kinetic_generator"
+  }
+}

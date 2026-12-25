@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "cBc",
+    "UMU",
+    "CCC"
+  ],
+  "key": {
+    "M": "ic2:machine",
+    "C": "ic2:crop_stick",
+    "c": "ic2:circuit",
+    "B": {
+      "tag": "c:wooden_chests"
+    },
+    "U": "ic2:empty_cell"
+  },
+  "consuming": true,
+  "result": {
+    "id": "ic2:cropmatron"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "PCP",
+    "C C",
+    "PCP"
+  ],
+  "key": {
+    "P": {
+      "tag": "c:steel_plates"
+    },
+    "C": "ic2:steel_casing"
+  },
+  "result": {
+    "id": "ic2:steel_storage_box"
+  }
+}

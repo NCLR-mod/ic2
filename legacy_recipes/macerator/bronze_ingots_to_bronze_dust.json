@@ -1,0 +1,9 @@
+{
+  "type": "ic2:macerator",
+  "ingredient": {
+    "tag": "c:bronze_ingots"
+  },
+  "result": {
+    "item": "ic2:bronze_dust"
+  }
+}

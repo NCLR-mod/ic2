@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "III",
+    "TBT",
+    "ICI"
+  ],
+  "key": {
+    "I": "ic2:iron_casing",
+    "T": "ic2:iron_tank",
+    "B": "ic2:copper_boiler",
+    "C": "ic2:heat_conductor"
+  },
+  "group": "steam_repressurizer",
+  "result": {
+    "id": "ic2:steam_repressurizer"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "I I",
+    "I I",
+    "ITI"
+  ],
+  "key": {
+    "I": {
+      "tag": "c:iron_plates"
+    },
+    "T": "ic2:treetap"
+  },
+  "result": {
+    "id": "ic2:mining_pipe",
+    "count": 16
+  }
+}

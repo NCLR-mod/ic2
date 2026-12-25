@@ -1,0 +1,43 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_plutonium_ingots": {
+      "conditions": {
+        "items": [
+          {
+            "tag": "c:plutonium_ingots"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "ic2:shaped/mox_4"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_uranium_ingots": {
+      "conditions": {
+        "items": [
+          {
+            "tag": "c:uranium_ingots"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_uranium_ingots",
+      "has_plutonium_ingots",
+      "has_the_recipe"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "ic2:shaped/mox_4"
+    ]
+  }
+}

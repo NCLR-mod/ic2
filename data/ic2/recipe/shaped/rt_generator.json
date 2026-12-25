@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "III",
+    "ICI",
+    "IGI"
+  ],
+  "key": {
+    "I": "ic2:iron_casing",
+    "C": "ic2:reactor_chamber",
+    "G": "ic2:generator"
+  },
+  "result": {
+    "id": "ic2:rt_generator"
+  }
+}

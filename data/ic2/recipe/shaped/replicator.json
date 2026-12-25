@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "SGS",
+    "TTT",
+    "VFV"
+  ],
+  "key": {
+    "T": "ic2:teleporter",
+    "S": "ic2:reinforced_stone",
+    "G": "ic2:reinforced_glass",
+    "F": "ic2:mfe",
+    "V": "ic2:hv_transformer"
+  },
+  "result": {
+    "id": "ic2:replicator"
+  }
+}

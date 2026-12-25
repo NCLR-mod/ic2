@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "GPG",
+    "GMG",
+    "GPG"
+  ],
+  "key": {
+    "G": "minecraft:glass_bottle",
+    "P": "minecraft:piston",
+    "M": "ic2:machine"
+  },
+  "result": {
+    "id": "ic2:stirling_kinetic_generator"
+  }
+}

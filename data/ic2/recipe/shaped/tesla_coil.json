@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "RRR",
+    "RMR",
+    "ICI"
+  ],
+  "key": {
+    "M": "ic2:mv_transformer",
+    "R": "minecraft:redstone",
+    "C": "ic2:circuit",
+    "I": "ic2:iron_casing"
+  },
+  "result": {
+    "id": "ic2:tesla_coil"
+  }
+}

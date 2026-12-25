@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "UUU",
+    "UMU",
+    "CCC"
+  ],
+  "key": {
+    "M": "ic2:machine",
+    "U": "ic2:fluid_ejector_upgrade",
+    "C": "ic2:empty_cell"
+  },
+  "consuming": true,
+  "result": {
+    "id": "ic2:fluid_distributor"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "RCR",
+    "CRC",
+    "RCR"
+  ],
+  "key": {
+    "R": "minecraft:redstone",
+    "C": {
+      "tag": "c:coal_dusts"
+    }
+  },
+  "hidden": true,
+  "result": {
+    "id": "minecraft:gunpowder",
+    "count": 3
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "RFR",
+    "RMR",
+    "RFR"
+  ],
+  "key": {
+    "R": "minecraft:redstone",
+    "F": "ic2:iron_fence",
+    "M": "ic2:machine"
+  },
+  "result": {
+    "id": "ic2:magnetizer"
+  }
+}

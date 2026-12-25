@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " I ",
+    "ICI",
+    " I "
+  ],
+  "key": {
+    "I": {
+      "tag": "c:lead_plates"
+    },
+    "C": "ic2:machine"
+  },
+  "result": {
+    "id": "ic2:reactor_chamber"
+  }
+}

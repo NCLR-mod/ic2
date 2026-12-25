@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "AAA",
+    "ABA",
+    "AAA"
+  ],
+  "key": {
+    "A": {
+      "tag": "c:steel_plates"
+    },
+    "B": {
+      "tag": "c:steel_ingots"
+    }
+  },
+  "result": {
+    "id": "ic2:steam_turbine_blade"
+  }
+}

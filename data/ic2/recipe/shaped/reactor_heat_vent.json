@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "CCC",
+    "CVC",
+    "CCC"
+  ],
+  "key": {
+    "V": "ic2:heat_vent",
+    "C": {
+      "tag": "c:copper_plates"
+    }
+  },
+  "result": {
+    "id": "ic2:reactor_heat_vent"
+  }
+}

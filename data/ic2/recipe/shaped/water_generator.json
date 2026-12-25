@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "SPS",
+    "PGP",
+    "SPS"
+  ],
+  "key": {
+    "S": "minecraft:stick",
+    "P": {
+      "tag": "minecraft:planks"
+    },
+    "G": "ic2:generator"
+  },
+  "result": {
+    "id": "ic2:water_generator",
+    "count": 2
+  }
+}

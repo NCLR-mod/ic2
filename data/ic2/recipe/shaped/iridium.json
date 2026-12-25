@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "IAI",
+    "ADA",
+    "IAI"
+  ],
+  "key": {
+    "I": "ic2:iridium_ore",
+    "A": "ic2:alloy",
+    "D": {
+      "tag": "c:diamonds"
+    }
+  },
+  "result": {
+    "id": "ic2:iridium"
+  }
+}

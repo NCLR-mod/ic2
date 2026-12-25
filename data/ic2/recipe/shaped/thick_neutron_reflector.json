@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "CRC",
+    "RCR",
+    "CRC"
+  ],
+  "key": {
+    "C": {
+      "tag": "c:copper_plates"
+    },
+    "R": "ic2:neutron_reflector"
+  },
+  "result": {
+    "id": "ic2:thick_neutron_reflector"
+  }
+}

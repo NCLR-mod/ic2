@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "UUU",
+    "CCC",
+    "UUU"
+  ],
+  "key": {
+    "U": {
+      "tag": "c:uranium_ingots"
+    },
+    "C": "ic2:small_uranium_235"
+  },
+  "group": "uranium",
+  "result": {
+    "id": "ic2:uranium"
+  }
+}

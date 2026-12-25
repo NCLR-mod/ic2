@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "AAA"
+  ],
+  "key": {
+    "A": "ic2:steam_turbine_blade"
+  },
+  "group": "steam_turbine",
+  "result": {
+    "id": "ic2:steam_turbine"
+  }
+}

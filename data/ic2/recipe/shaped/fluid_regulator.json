@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "III",
+    "CGC",
+    "IBI"
+  ],
+  "key": {
+    "I": "ic2:iron_casing",
+    "C": "ic2:empty_cell",
+    "G": "ic2:electric_motor",
+    "B": "ic2:circuit"
+  },
+  "consuming": true,
+  "result": {
+    "id": "ic2:fluid_regulator"
+  }
+}

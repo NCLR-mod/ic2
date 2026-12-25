@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "GGG",
+    "WTW",
+    "GEG"
+  ],
+  "key": {
+    "G": "minecraft:glass",
+    "W": "ic2:double_insulated_gold_cable",
+    "T": "ic2:mv_transformer",
+    "E": "ic2:circuit"
+  },
+  "result": {
+    "id": "ic2:transformer_upgrade"
+  }
+}

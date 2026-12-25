@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " B ",
+    "III",
+    " F "
+  ],
+  "key": {
+    "B": "ic2:re_battery",
+    "F": "ic2:iron_furnace",
+    "I": {
+      "tag": "c:iron_plates"
+    }
+  },
+  "result": {
+    "id": "ic2:generator"
+  }
+}

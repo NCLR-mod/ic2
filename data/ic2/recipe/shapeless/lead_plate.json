@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "tag": "c:lead_ingots"
+    },
+    {
+      "tag": "ic2:forge_hammers"
+    }
+  ],
+  "result": {
+    "id": "ic2:lead_plate"
+  }
+}

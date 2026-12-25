@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "ICI",
+    "IFI",
+    "R R"
+  ],
+  "key": {
+    "I": "ic2:iron_casing",
+    "C": "ic2:circuit",
+    "F": "ic2:empty_cell",
+    "R": "minecraft:redstone"
+  },
+  "consuming": true,
+  "result": {
+    "id": "ic2:jetpack"
+  }
+}

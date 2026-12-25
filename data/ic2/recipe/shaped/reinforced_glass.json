@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "GAG",
+    "GGG",
+    "GAG"
+  ],
+  "key": {
+    "G": "minecraft:glass",
+    "A": "ic2:alloy"
+  },
+  "result": {
+    "id": "ic2:reinforced_glass",
+    "count": 7
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "RCR",
+    "RMR",
+    "RCR"
+  ],
+  "key": {
+    "R": "ic2:thick_neutron_reflector",
+    "C": "ic2:advanced_circuit",
+    "M": "ic2:advanced_machine"
+  },
+  "hidden": true,
+  "result": {
+    "id": "ic2:nuke"
+  }
+}

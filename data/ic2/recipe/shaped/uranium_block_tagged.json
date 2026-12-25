@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "UUU",
+    "UUU",
+    "UUU"
+  ],
+  "key": {
+    "U": {
+      "tag": "c:uranium_ingots"
+    }
+  },
+  "group": "uranium_block",
+  "result": {
+    "id": "ic2:uranium_block"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "PUP",
+    "U U",
+    "PUP"
+  ],
+  "key": {
+    "U": "ic2:empty_cell",
+    "P": "ic2:iridium"
+  },
+  "consuming": true,
+  "result": {
+    "id": "ic2:iridium_tank"
+  }
+}

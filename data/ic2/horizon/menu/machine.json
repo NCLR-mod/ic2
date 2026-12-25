@@ -1,0 +1,13 @@
+{
+  "slots": 5,
+  "data_slots": 12,
+  "results": [
+    2,
+    3,
+    4
+  ],
+  "inputs": [
+    0,
+    1
+  ]
+}

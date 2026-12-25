@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "LCL",
+    "LDL",
+    "LCL"
+  ],
+  "key": {
+    "D": "ic2:energy_crystal",
+    "C": "ic2:advanced_circuit",
+    "L": {
+      "tag": "c:lapis_dusts"
+    }
+  },
+  "result": {
+    "id": "ic2:lapotron_crystal"
+  }
+}

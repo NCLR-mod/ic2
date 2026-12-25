@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "MMM",
+    "MMM",
+    "MMM"
+  ],
+  "key": {
+    "M": {
+      "tag": "c:raw_tin"
+    }
+  },
+  "result": {
+    "id": "ic2:raw_tin_block"
+  }
+}

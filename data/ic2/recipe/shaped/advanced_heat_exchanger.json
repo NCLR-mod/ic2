@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "GcG",
+    "SCS",
+    "GcG"
+  ],
+  "key": {
+    "S": "ic2:heat_exchanger",
+    "C": {
+      "tag": "c:copper_plates"
+    },
+    "G": {
+      "tag": "c:lapis_plates"
+    },
+    "c": "ic2:circuit"
+  },
+  "result": {
+    "id": "ic2:advanced_heat_exchanger"
+  }
+}

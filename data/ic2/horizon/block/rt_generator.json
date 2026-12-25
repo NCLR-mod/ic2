@@ -1,0 +1,13 @@
+{
+  "template": "minecraft:stone",
+  "state_properties": {
+    "active": {
+      "type": "boolean"
+    }
+  },
+  "default_state": {
+    "active": "false"
+  },
+  "item": true,
+  "menu": "ic2:machine"
+}

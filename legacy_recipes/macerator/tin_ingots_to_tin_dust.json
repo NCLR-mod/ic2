@@ -1,0 +1,9 @@
+{
+  "type": "ic2:macerator",
+  "ingredient": {
+    "tag": "c:tin_ingots"
+  },
+  "result": {
+    "item": "ic2:tin_dust"
+  }
+}

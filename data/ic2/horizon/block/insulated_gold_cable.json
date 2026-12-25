@@ -1,0 +1,54 @@
+{
+  "template": "minecraft:stone",
+  "state_properties": {
+    "color": {
+      "type": "enum",
+      "values": [
+        "white",
+        "orange",
+        "magenta",
+        "light_blue",
+        "yellow",
+        "lime",
+        "pink",
+        "gray",
+        "light_gray",
+        "cyan",
+        "purple",
+        "blue",
+        "brown",
+        "green",
+        "red",
+        "black"
+      ]
+    },
+    "north": {
+      "type": "boolean"
+    },
+    "east": {
+      "type": "boolean"
+    },
+    "south": {
+      "type": "boolean"
+    },
+    "west": {
+      "type": "boolean"
+    },
+    "up": {
+      "type": "boolean"
+    },
+    "down": {
+      "type": "boolean"
+    }
+  },
+  "default_state": {
+    "color": "white",
+    "north": "true",
+    "east": "true",
+    "south": "true",
+    "west": "true",
+    "up": "true",
+    "down": "true"
+  },
+  "item": true
+}

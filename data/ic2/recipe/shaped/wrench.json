@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "B B",
+    "BBB",
+    " B "
+  ],
+  "key": {
+    "B": {
+      "tag": "c:bronze_ingots"
+    }
+  },
+  "group": "wrench",
+  "result": {
+    "id": "ic2:wrench"
+  }
+}

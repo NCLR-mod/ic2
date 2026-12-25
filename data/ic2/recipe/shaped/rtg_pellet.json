@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "RAR",
+    "RAR",
+    "RAR"
+  ],
+  "key": {
+    "R": "ic2:dense_iron_plate",
+    "A": "ic2:plutonium"
+  },
+  "group": "rtg_pellet",
+  "result": {
+    "id": "ic2:rtg_pellet"
+  }
+}

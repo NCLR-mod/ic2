@@ -1,0 +1,12 @@
+{
+  "template": "minecraft:stone",
+  "state_properties": {
+    "crossing_base": {
+      "type": "boolean"
+    }
+  },
+  "default_state": {
+    "crossing_base": "false"
+  },
+  "item": true
+}

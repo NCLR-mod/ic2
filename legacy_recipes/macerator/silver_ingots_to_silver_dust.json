@@ -1,0 +1,9 @@
+{
+  "type": "ic2:macerator",
+  "ingredient": {
+    "tag": "c:silver_ingots"
+  },
+  "result": {
+    "item": "ic2:silver_dust"
+  }
+}

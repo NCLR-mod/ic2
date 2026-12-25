@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "InI",
+    "RLR"
+  ],
+  "key": {
+    "n": "ic2:nano_boots",
+    "I": "ic2:iridium",
+    "L": "ic2:lapotron_crystal",
+    "R": "ic2:rubber_boots"
+  },
+  "result": {
+    "id": "ic2:quantum_boots"
+  }
+}

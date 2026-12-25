@@ -1,0 +1,9 @@
+{
+  "type": "ic2:macerator",
+  "ingredient": {
+    "tag": "c:obsidian_plates"
+  },
+  "result": {
+    "item": "ic2:obsidian_dust"
+  }
+}

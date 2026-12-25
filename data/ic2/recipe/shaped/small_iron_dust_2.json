@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "TCT",
+    "CTC",
+    "TCT"
+  ],
+  "key": {
+    "C": {
+      "tag": "c:copper_dusts"
+    },
+    "T": {
+      "tag": "c:tin_dusts"
+    }
+  },
+  "hidden": true,
+  "group": "small_iron_dust",
+  "result": {
+    "id": "ic2:small_iron_dust"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "mMm",
+    "M#M",
+    "mMm"
+  ],
+  "key": {
+    "#": "ic2:blank_tfbp",
+    "M": "minecraft:brown_mushroom",
+    "m": "minecraft:mycelium"
+  },
+  "result": {
+    "id": "ic2:mushroom_tfbp"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "IBI",
+    "ICI",
+    "IGI"
+  ],
+  "key": {
+    "I": "ic2:iron_casing",
+    "B": "ic2:re_battery",
+    "G": "ic2:heat_conductor",
+    "C": "ic2:circuit"
+  },
+  "result": {
+    "id": "ic2:electric_heat_generator"
+  }
+}

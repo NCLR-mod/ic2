@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "PUP",
+    "U U",
+    "PUP"
+  ],
+  "key": {
+    "U": "ic2:empty_cell",
+    "P": {
+      "tag": "c:steel_plates"
+    }
+  },
+  "consuming": true,
+  "result": {
+    "id": "ic2:steel_tank"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "ic2:rubber_planks"
+  ],
+  "result": {
+    "id": "ic2:rubber_button"
+  }
+}

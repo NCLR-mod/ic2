@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " G ",
+    "GSG",
+    " G "
+  ],
+  "key": {
+    "S": "ic2:heat_exchanger",
+    "G": {
+      "tag": "c:gold_plates"
+    }
+  },
+  "result": {
+    "id": "ic2:heat_exchanger"
+  }
+}

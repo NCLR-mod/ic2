@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "SAS",
+    "CMC",
+    "SAS"
+  ],
+  "key": {
+    "M": "ic2:machine",
+    "A": "ic2:alloy",
+    "S": {
+      "tag": "c:steel_plates"
+    },
+    "C": "ic2:carbon_plate"
+  },
+  "result": {
+    "id": "ic2:advanced_machine"
+  }
+}

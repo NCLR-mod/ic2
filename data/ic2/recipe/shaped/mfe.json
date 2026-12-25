@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "cCc",
+    "CMC",
+    "cCc"
+  ],
+  "key": {
+    "M": "ic2:machine",
+    "c": "ic2:double_insulated_gold_cable",
+    "C": "ic2:energy_crystal"
+  },
+  "result": {
+    "id": "ic2:mfe"
+  }
+}

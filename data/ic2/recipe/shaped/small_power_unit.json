@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " AC",
+    "BIM",
+    " AC"
+  ],
+  "key": {
+    "C": "ic2:iron_casing",
+    "B": "ic2:re_battery",
+    "I": "ic2:circuit",
+    "M": "ic2:electric_motor",
+    "A": "ic2:copper_cable"
+  },
+  "result": {
+    "id": "ic2:small_power_unit"
+  }
+}

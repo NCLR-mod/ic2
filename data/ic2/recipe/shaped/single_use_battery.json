@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "C",
+    "R",
+    "D"
+  ],
+  "key": {
+    "D": {
+      "tag": "c:coal_dusts"
+    },
+    "R": "minecraft:redstone",
+    "C": "ic2:insulated_copper_cable"
+  },
+  "result": {
+    "id": "ic2:single_use_battery",
+    "count": 5
+  }
+}

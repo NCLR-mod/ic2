@@ -1,0 +1,45 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_iron_plates": {
+      "conditions": {
+        "items": [
+          {
+            "tag": "c:iron_plates"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_mox_fuel_rod": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ic2:mox_fuel_rod"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "ic2:shaped/dual_mox_fuel_rod"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_mox_fuel_rod",
+      "has_iron_plates",
+      "has_the_recipe"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "ic2:shaped/dual_mox_fuel_rod"
+    ]
+  }
+}

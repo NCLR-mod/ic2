@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "GGG",
+    "G G",
+    "CMC"
+  ],
+  "key": {
+    "C": "ic2:empty_cell",
+    "M": "ic2:machine",
+    "G": "minecraft:glass"
+  },
+  "consuming": true,
+  "result": {
+    "id": "ic2:solar_distiller"
+  }
+}

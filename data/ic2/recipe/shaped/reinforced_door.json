@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "ILI",
+    "ILI",
+    "ILI"
+  ],
+  "key": {
+    "I": {
+      "tag": "c:iron_plates"
+    },
+    "L": {
+      "tag": "c:lead_plates"
+    }
+  },
+  "result": {
+    "id": "ic2:reinforced_door"
+  }
+}

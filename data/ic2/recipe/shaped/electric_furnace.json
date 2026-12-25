@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " C ",
+    "RFR"
+  ],
+  "key": {
+    "C": "ic2:circuit",
+    "R": "minecraft:redstone",
+    "F": "ic2:iron_furnace"
+  },
+  "result": {
+    "id": "ic2:electric_furnace"
+  }
+}

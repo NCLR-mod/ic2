@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "ic2:scrap",
+    "ic2:scrap",
+    "ic2:fertilizer"
+  ],
+  "result": {
+    "id": "ic2:fertilizer",
+    "count": 2
+  }
+}

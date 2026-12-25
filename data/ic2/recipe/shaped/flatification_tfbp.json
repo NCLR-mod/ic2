@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " D ",
+    "D#D",
+    " D "
+  ],
+  "key": {
+    "#": "ic2:blank_tfbp",
+    "D": "minecraft:dirt"
+  },
+  "result": {
+    "id": "ic2:flatification_tfbp"
+  }
+}

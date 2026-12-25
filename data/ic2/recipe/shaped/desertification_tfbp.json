@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " S ",
+    "S#S",
+    " S "
+  ],
+  "key": {
+    "#": "ic2:blank_tfbp",
+    "S": "minecraft:sand"
+  },
+  "result": {
+    "id": "ic2:desertification_tfbp"
+  }
+}

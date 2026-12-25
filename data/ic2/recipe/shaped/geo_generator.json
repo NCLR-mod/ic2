@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "gCg",
+    "gCg",
+    "IGI"
+  ],
+  "key": {
+    "G": "ic2:generator",
+    "C": "ic2:empty_cell",
+    "g": "minecraft:glass",
+    "I": "ic2:iron_casing"
+  },
+  "consuming": true,
+  "result": {
+    "id": "ic2:geo_generator"
+  }
+}

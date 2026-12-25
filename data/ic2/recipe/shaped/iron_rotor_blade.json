@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "PSP",
+    "PSP",
+    "PSP"
+  ],
+  "key": {
+    "P": {
+      "tag": "c:iron_plates"
+    },
+    "S": "minecraft:iron_ingot"
+  },
+  "result": {
+    "id": "ic2:iron_rotor_blade"
+  }
+}

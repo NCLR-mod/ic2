@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "###",
+    "#O#",
+    "###"
+  ],
+  "key": {
+    "#": "ic2:coal_block",
+    "O": [
+      "minecraft:obsidian",
+      "minecraft:iron_block",
+      "minecraft:bricks"
+    ]
+  },
+  "result": {
+    "id": "ic2:coal_chunk"
+  }
+}

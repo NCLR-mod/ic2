@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "TMT",
+    "TCT"
+  ],
+  "key": {
+    "T": "ic2:treetap",
+    "M": "ic2:machine",
+    "C": "ic2:circuit"
+  },
+  "result": {
+    "id": "ic2:extractor"
+  }
+}

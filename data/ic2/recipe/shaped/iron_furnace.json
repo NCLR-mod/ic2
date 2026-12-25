@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " I ",
+    "I I",
+    "IFI"
+  ],
+  "key": {
+    "I": {
+      "tag": "c:iron_plates"
+    },
+    "F": "minecraft:furnace"
+  },
+  "result": {
+    "id": "ic2:iron_furnace"
+  }
+}

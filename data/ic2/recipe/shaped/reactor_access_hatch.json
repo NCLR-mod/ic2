@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "VVV",
+    "VHV",
+    "VVV"
+  ],
+  "key": {
+    "V": "ic2:reactor_vessel",
+    "H": {
+      "tag": "minecraft:trapdoors"
+    }
+  },
+  "result": {
+    "id": "ic2:reactor_access_hatch"
+  }
+}

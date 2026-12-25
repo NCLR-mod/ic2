@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "XXX",
+    "XXX",
+    "XXX"
+  ],
+  "key": {
+    "X": "ic2:small_copper_dust"
+  },
+  "result": {
+    "id": "ic2:copper_dust"
+  }
+}

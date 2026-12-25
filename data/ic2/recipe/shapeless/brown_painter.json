@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "ic2:painter",
+    "minecraft:brown_dye"
+  ],
+  "result": {
+    "id": "ic2:brown_painter"
+  }
+}

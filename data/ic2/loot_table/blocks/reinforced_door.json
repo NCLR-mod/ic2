@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "bonus_rolls": 0.0,
+      "conditions": [
+        {
+          "type": "minecraft:survives_explosion"
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "conditions": [
+            {
+              "block": "ic2:reinforced_door",
+              "properties": {
+                "half": "lower"
+              },
+              "type": "minecraft:block_state_property"
+            }
+          ],
+          "name": "ic2:reinforced_door"
+        }
+      ],
+      "rolls": 1.0
+    }
+  ]
+}

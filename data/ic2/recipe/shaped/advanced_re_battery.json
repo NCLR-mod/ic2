@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "CTC",
+    "TST",
+    "TLT"
+  ],
+  "key": {
+    "T": "ic2:bronze_casing",
+    "S": {
+      "tag": "c:sulfur_dusts"
+    },
+    "L": {
+      "tag": "c:lead_dusts"
+    },
+    "C": "ic2:insulated_copper_cable"
+  },
+  "result": {
+    "id": "ic2:advanced_re_battery"
+  }
+}

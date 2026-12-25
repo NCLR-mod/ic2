@@ -1,0 +1,23 @@
+{
+  "template": "minecraft:oak_log",
+  "state_properties": {
+    "state": {
+      "type": "enum",
+      "values": [
+        "plain",
+        "dry_north",
+        "dry_south",
+        "dry_west",
+        "dry_east",
+        "wet_north",
+        "wet_south",
+        "wet_west",
+        "wet_east"
+      ]
+    }
+  },
+  "default_state": {
+    "state": "plain"
+  },
+  "item": true
+}

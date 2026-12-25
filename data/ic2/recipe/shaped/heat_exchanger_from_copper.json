@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "CcC",
+    "TCT",
+    "CTC"
+  ],
+  "key": {
+    "c": "ic2:circuit",
+    "T": {
+      "tag": "c:tin_plates"
+    },
+    "C": {
+      "tag": "c:copper_plates"
+    }
+  },
+  "result": {
+    "id": "ic2:heat_exchanger"
+  }
+}

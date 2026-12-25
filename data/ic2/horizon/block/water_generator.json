@@ -1,0 +1,19 @@
+{
+  "template": "minecraft:stone",
+  "state_properties": {
+    "facing": {
+      "type": "enum",
+      "values": [
+        "east",
+        "north",
+        "south",
+        "west"
+      ]
+    }
+  },
+  "default_state": {
+    "facing": "east"
+  },
+  "item": true,
+  "menu": "ic2:machine"
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "ISI",
+    "S S",
+    "ISI"
+  ],
+  "key": {
+    "I": "ic2:iridium",
+    "S": {
+      "tag": "c:steel_plates"
+    }
+  },
+  "result": {
+    "id": "ic2:iridium_storage_box"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "GnG",
+    "ILI",
+    "CNC"
+  ],
+  "key": {
+    "N": "ic2:hazmat_helmet",
+    "n": "ic2:nano_helmet",
+    "I": "ic2:iridium",
+    "L": "ic2:lapotron_crystal",
+    "G": "ic2:reinforced_glass",
+    "C": "ic2:advanced_circuit"
+  },
+  "result": {
+    "id": "ic2:quantum_helmet"
+  }
+}

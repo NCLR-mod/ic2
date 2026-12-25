@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "ic2:reactor_plating",
+    "ic2:alloy",
+    "ic2:alloy"
+  ],
+  "result": {
+    "id": "ic2:containment_reactor_plating"
+  }
+}

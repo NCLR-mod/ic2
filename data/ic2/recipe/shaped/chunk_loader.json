@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "TET",
+    "LML",
+    "TCT"
+  ],
+  "key": {
+    "T": {
+      "tag": "c:tin_plates"
+    },
+    "E": "minecraft:ender_pearl",
+    "L": "minecraft:lapis_lazuli",
+    "M": "ic2:machine",
+    "C": "ic2:circuit"
+  },
+  "result": {
+    "id": "ic2:chunk_loader"
+  }
+}

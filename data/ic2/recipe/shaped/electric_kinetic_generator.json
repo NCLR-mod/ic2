@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "IBI",
+    "ISI",
+    "IMI"
+  ],
+  "key": {
+    "I": "ic2:iron_casing",
+    "B": "ic2:re_battery",
+    "M": "ic2:electric_motor",
+    "S": "ic2:iron_shaft"
+  },
+  "result": {
+    "id": "ic2:electric_kinetic_generator"
+  }
+}

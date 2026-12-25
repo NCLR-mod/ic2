@@ -1,0 +1,52 @@
+{
+  "template": "minecraft:wheat",
+  "state_properties": {
+    "crop_type": {
+      "type": "enum",
+      "values": [
+        "none",
+        "crossing_base",
+        "wheat",
+        "pumpkin",
+        "melon",
+        "dandelion",
+        "poppy",
+        "blackthorn",
+        "tulip",
+        "cyazint",
+        "venomilia",
+        "reed",
+        "sticky_reed",
+        "cocoa",
+        "flax",
+        "red_mushroom",
+        "brown_mushroom",
+        "nether_wart",
+        "terra_wart",
+        "oak_sapling",
+        "spruce_sapling",
+        "birch_sapling",
+        "jungle_sapling",
+        "acacia_sapling",
+        "dark_oak_sapling",
+        "ferru",
+        "cyprium",
+        "stagnium",
+        "plumbiscus",
+        "aurelia",
+        "shining",
+        "red_wheat",
+        "coffee",
+        "hops",
+        "carrots",
+        "potato",
+        "eating_plant",
+        "beetroots"
+      ]
+    }
+  },
+  "default_state": {
+    "crop_type": "none"
+  },
+  "item": false
+}

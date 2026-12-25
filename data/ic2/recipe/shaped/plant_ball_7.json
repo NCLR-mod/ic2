@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "PPP",
+    "P P",
+    "PPP"
+  ],
+  "key": {
+    "P": "minecraft:wheat_seeds"
+  },
+  "group": "plant_ball",
+  "result": {
+    "id": "ic2:plant_ball"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "SAS",
+    "SCS",
+    "SAS"
+  ],
+  "key": {
+    "A": "minecraft:sand",
+    "C": "minecraft:clay_ball",
+    "S": {
+      "tag": "c:stone_dusts"
+    }
+  },
+  "result": {
+    "id": "ic2:cf_powder"
+  }
+}

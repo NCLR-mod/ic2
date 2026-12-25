@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "R",
+    "G",
+    "C"
+  ],
+  "key": {
+    "R": "minecraft:redstone",
+    "G": "ic2:grin_powder",
+    "C": "ic2:empty_cell"
+  },
+  "result": {
+    "id": "ic2:weed_ex_cell"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "BBB",
+    "B B",
+    "B B"
+  ],
+  "key": {
+    "B": {
+      "tag": "c:bronze_ingots"
+    }
+  },
+  "result": {
+    "id": "ic2:bronze_leggings"
+  }
+}

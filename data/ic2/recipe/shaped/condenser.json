@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "CIC",
+    "CAC",
+    "IBI"
+  ],
+  "key": {
+    "C": "ic2:empty_cell",
+    "I": "ic2:iron_casing",
+    "B": "ic2:circuit",
+    "A": "ic2:machine"
+  },
+  "consuming": true,
+  "result": {
+    "id": "ic2:condenser"
+  }
+}

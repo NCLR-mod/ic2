@@ -1,0 +1,31 @@
+{
+  "template": "minecraft:stone",
+  "state_properties": {
+    "foam": {
+      "type": "enum",
+      "values": [
+        "soft",
+        "hard_white",
+        "hard_orange",
+        "hard_magenta",
+        "hard_light_blue",
+        "hard_yellow",
+        "hard_lime",
+        "hard_pink",
+        "hard_gray",
+        "hard_light_gray",
+        "hard_cyan",
+        "hard_purple",
+        "hard_blue",
+        "hard_brown",
+        "hard_green",
+        "hard_red",
+        "hard_black"
+      ]
+    }
+  },
+  "default_state": {
+    "foam": "soft"
+  },
+  "item": false
+}

@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "CCC",
+    "BSS",
+    "ECC"
+  ],
+  "key": {
+    "S": "ic2:iron_shaft",
+    "B": "ic2:copper_boiler",
+    "C": "ic2:steel_casing",
+    "E": "ic2:empty_cell"
+  },
+  "consuming": true,
+  "result": {
+    "id": "ic2:steam_kinetic_generator"
+  }
+}

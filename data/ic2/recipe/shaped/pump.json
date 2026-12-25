@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "cCc",
+    "cMc",
+    "PTP"
+  ],
+  "key": {
+    "c": "ic2:empty_cell",
+    "T": "ic2:treetap",
+    "P": "ic2:mining_pipe",
+    "M": "ic2:machine",
+    "C": "ic2:circuit"
+  },
+  "consuming": true,
+  "result": {
+    "id": "ic2:pump"
+  }
+}

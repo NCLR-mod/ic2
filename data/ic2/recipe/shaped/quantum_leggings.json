@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "MLM",
+    "InI",
+    "G G"
+  ],
+  "key": {
+    "n": "ic2:nano_leggings",
+    "I": "ic2:iridium",
+    "L": "ic2:lapotron_crystal",
+    "G": "minecraft:glowstone_dust",
+    "M": "ic2:machine"
+  },
+  "result": {
+    "id": "ic2:quantum_leggings"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "CCC",
+    "CWC",
+    "CCC"
+  ],
+  "key": {
+    "C": {
+      "tag": "c:coal_dusts"
+    },
+    "W": {
+      "fluid": "minecraft:water",
+      "amount": 1000
+    }
+  },
+  "result": {
+    "id": "ic2:coal_fuel_dust",
+    "count": 8
+  }
+}

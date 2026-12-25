@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "RRR",
+    "CMC"
+  ],
+  "key": {
+    "R": "minecraft:redstone",
+    "C": {
+      "tag": "c:wooden_chests"
+    },
+    "M": "ic2:machine"
+  },
+  "result": {
+    "id": "ic2:trade_o_mat"
+  }
+}

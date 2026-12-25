@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "ic2:wrench",
+    "ic2:small_power_unit"
+  ],
+  "result": {
+    "id": "ic2:electric_wrench"
+  }
+}

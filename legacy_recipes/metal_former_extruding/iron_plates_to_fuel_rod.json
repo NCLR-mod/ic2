@@ -1,0 +1,9 @@
+{
+  "type": "ic2:metal_former_extruding",
+  "ingredient": {
+    "tag": "c:iron_plates"
+  },
+  "result": {
+    "item": "ic2:fuel_rod"
+  }
+}

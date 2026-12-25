@@ -1,0 +1,72 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "ic2:rubber_log"
+        }
+      ],
+      "conditions": [
+        {
+          "type": "minecraft:survives_explosion"
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "ic2:resin"
+        }
+      ],
+      "conditions": [
+        {
+          "type": "minecraft:survives_explosion"
+        },
+        {
+          "term": {
+            "terms": [
+              {
+                "block": "ic2:rubber_log",
+                "properties": {
+                  "state": "plain_x"
+                },
+                "type": "minecraft:block_state_property"
+              },
+              {
+                "block": "ic2:rubber_log",
+                "properties": {
+                  "state": "plain_y"
+                },
+                "type": "minecraft:block_state_property"
+              },
+              {
+                "block": "ic2:rubber_log",
+                "properties": {
+                  "state": "plain_z"
+                },
+                "type": "minecraft:block_state_property"
+              }
+            ],
+            "type": "minecraft:any_of"
+          },
+          "type": "minecraft:inverted"
+        },
+        {
+          "enchantment": "minecraft:fortune",
+          "chances": [
+            0.1666666666666667,
+            0.18,
+            0.21,
+            0.25
+          ],
+          "type": "minecraft:table_bonus"
+        }
+      ]
+    }
+  ]
+}

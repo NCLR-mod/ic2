@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "hidden": true,
+  "ingredients": [
+    "minecraft:piston",
+    "ic2:resin"
+  ],
+  "result": {
+    "id": "minecraft:sticky_piston"
+  }
+}

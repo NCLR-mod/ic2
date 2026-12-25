@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "WRW"
+  ],
+  "key": {
+    "W": {
+      "tag": "minecraft:wool_carpets"
+    },
+    "R": "ic2:resin_sheet"
+  },
+  "result": {
+    "id": "ic2:wool_sheet"
+  }
+}

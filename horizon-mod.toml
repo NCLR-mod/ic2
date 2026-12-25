@@ -1,0 +1,14 @@
+id = "ic2"
+name = "IndustrialCraft 2"
+version = "2.9.40-horizon.5"
+description = "IndustrialCraft 2 (Fabric 1.19.2) ported to Horizon: machines with custom GUI and processing logic, generators, storage, an EU cable network, rubber trees, resources, recipes and world generation."
+authors = ["IC2 Team (original); Horizon port"]
+license = "IC2"
+api = "0.2"
+side = "both"
+capabilities = ["registries"]
+wasm_call_budget_ms = 5000
+
+[wasm]
+sha512 = "beae7ba61465bcad0b8fa004949cd8d0426a01b135cbda8a70f10c5cf1fbe146bb5f4bd930070c36acfbcfe6ab8518af4a3478474d935e3f4f15d6a5ab79e7c6"
+toolchain = "1.99.1 58cf8f9c35b355199727627d07ae34a4e2846d67"

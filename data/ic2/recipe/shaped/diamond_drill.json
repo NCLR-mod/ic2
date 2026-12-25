@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " D ",
+    "DdD"
+  ],
+  "key": {
+    "D": {
+      "tag": "c:diamonds"
+    },
+    "d": "ic2:drill"
+  },
+  "result": {
+    "id": "ic2:diamond_drill"
+  }
+}

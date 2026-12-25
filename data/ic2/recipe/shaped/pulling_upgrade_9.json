@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "T T",
+    " P ",
+    "T T"
+  ],
+  "key": {
+    "T": "ic2:dense_tin_plate",
+    "P": "minecraft:sticky_piston"
+  },
+  "group": "pulling_upgrade",
+  "result": {
+    "id": "ic2:pulling_upgrade",
+    "count": 9
+  }
+}

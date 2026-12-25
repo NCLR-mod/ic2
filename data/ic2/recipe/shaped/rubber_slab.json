@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "PPP"
+  ],
+  "key": {
+    "P": "ic2:rubber_planks"
+  },
+  "result": {
+    "id": "ic2:rubber_slab",
+    "count": 6
+  }
+}

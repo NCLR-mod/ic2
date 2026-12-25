@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "CBC",
+    "MAT",
+    "CBC"
+  ],
+  "key": {
+    "A": "ic2:advanced_machine",
+    "B": "ic2:miner",
+    "C": "ic2:alloy",
+    "T": "ic2:teleporter",
+    "M": "ic2:mfe"
+  },
+  "result": {
+    "id": "ic2:advanced_miner"
+  }
+}

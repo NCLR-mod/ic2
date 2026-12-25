@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "III",
+    "BBB",
+    "TTT"
+  ],
+  "key": {
+    "I": {
+      "tag": "c:iron_plates"
+    },
+    "B": {
+      "tag": "c:bronze_plates"
+    },
+    "T": {
+      "tag": "c:tin_plates"
+    }
+  },
+  "result": {
+    "id": "ic2:mixed_metal_ingot",
+    "count": 2
+  }
+}

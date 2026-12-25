@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "ic2:rubber",
+    "ic2:rubber",
+    "ic2:rubber",
+    "ic2:iron_cable"
+  ],
+  "result": {
+    "id": "ic2:triple_insulated_iron_cable"
+  }
+}

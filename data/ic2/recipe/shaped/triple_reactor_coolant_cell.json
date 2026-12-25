@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "TTT",
+    "CCC",
+    "TTT"
+  ],
+  "key": {
+    "C": "ic2:reactor_coolant_cell",
+    "T": {
+      "tag": "c:tin_plates"
+    }
+  },
+  "result": {
+    "id": "ic2:triple_reactor_coolant_cell"
+  }
+}

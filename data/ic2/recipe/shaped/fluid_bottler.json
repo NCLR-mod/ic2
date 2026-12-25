@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " T ",
+    " T ",
+    "CMC"
+  ],
+  "key": {
+    "T": "ic2:empty_cell",
+    "M": "ic2:machine",
+    "C": "ic2:circuit"
+  },
+  "consuming": true,
+  "result": {
+    "id": "ic2:fluid_bottler"
+  }
+}

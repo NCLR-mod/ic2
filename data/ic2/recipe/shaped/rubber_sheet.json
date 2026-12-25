@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "RRR",
+    "RRR"
+  ],
+  "key": {
+    "R": "ic2:rubber"
+  },
+  "result": {
+    "id": "ic2:rubber_sheet",
+    "count": 3
+  }
+}

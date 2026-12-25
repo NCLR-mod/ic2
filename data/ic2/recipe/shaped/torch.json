@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "R",
+    "I"
+  ],
+  "key": {
+    "I": "minecraft:stick",
+    "R": "ic2:resin"
+  },
+  "hidden": true,
+  "result": {
+    "id": "minecraft:torch",
+    "count": 4
+  }
+}

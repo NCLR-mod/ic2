@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:copper_ingot",
+    {
+      "tag": "ic2:forge_hammers"
+    }
+  ],
+  "result": {
+    "id": "ic2:copper_plate"
+  }
+}

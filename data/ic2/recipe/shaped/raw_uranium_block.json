@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "MMM",
+    "MMM",
+    "MMM"
+  ],
+  "key": {
+    "M": {
+      "tag": "c:raw_uranium"
+    }
+  },
+  "result": {
+    "id": "ic2:raw_uranium_block"
+  }
+}

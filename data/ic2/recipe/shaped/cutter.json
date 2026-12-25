@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "A A",
+    " A ",
+    "I I"
+  ],
+  "key": {
+    "A": {
+      "tag": "c:iron_plates"
+    },
+    "I": "minecraft:iron_ingot"
+  },
+  "result": {
+    "id": "ic2:cutter"
+  }
+}

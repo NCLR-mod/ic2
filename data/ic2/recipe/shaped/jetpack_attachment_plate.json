@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "IAI",
+    "CRC",
+    "IAI"
+  ],
+  "key": {
+    "R": {
+      "tag": "c:steel_plates"
+    },
+    "A": "ic2:alloy",
+    "C": "ic2:carbon_plate",
+    "I": {
+      "tag": "c:iridium_nuggets"
+    }
+  },
+  "result": {
+    "id": "ic2:jetpack_attachment_plate"
+  }
+}

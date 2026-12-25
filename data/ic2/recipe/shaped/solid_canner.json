@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " T ",
+    " T ",
+    "CMC"
+  ],
+  "key": {
+    "T": "ic2:tin_can",
+    "M": "ic2:machine",
+    "C": "ic2:circuit"
+  },
+  "result": {
+    "id": "ic2:solid_canner"
+  }
+}

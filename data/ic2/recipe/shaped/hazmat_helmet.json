@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " O ",
+    "RGR",
+    "R#R"
+  ],
+  "key": {
+    "R": "ic2:rubber",
+    "G": "minecraft:glass",
+    "#": "minecraft:iron_bars",
+    "O": "minecraft:orange_dye"
+  },
+  "result": {
+    "id": "ic2:hazmat_helmet"
+  }
+}

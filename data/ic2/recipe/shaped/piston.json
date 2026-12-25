@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "TTT",
+    "#X#",
+    "#R#"
+  ],
+  "key": {
+    "#": "minecraft:cobblestone",
+    "X": {
+      "tag": "c:bronze_ingots"
+    },
+    "R": "minecraft:redstone",
+    "T": {
+      "tag": "minecraft:planks"
+    }
+  },
+  "hidden": true,
+  "result": {
+    "id": "minecraft:piston"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "UUU",
+    "CCC",
+    "UUU"
+  ],
+  "key": {
+    "U": {
+      "tag": "c:uranium_ingots"
+    },
+    "C": {
+      "tag": "c:plutonium_ingots"
+    }
+  },
+  "group": "mox",
+  "result": {
+    "id": "ic2:mox"
+  }
+}

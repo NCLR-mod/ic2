@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "T T",
+    " P ",
+    "T T"
+  ],
+  "key": {
+    "T": "ic2:dense_tin_plate",
+    "P": "minecraft:piston"
+  },
+  "group": "ejector_upgrade",
+  "result": {
+    "id": "ic2:ejector_upgrade",
+    "count": 9
+  }
+}

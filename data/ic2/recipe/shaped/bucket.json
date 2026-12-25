@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "T T",
+    " T "
+  ],
+  "key": {
+    "T": {
+      "tag": "c:tin_ingots"
+    }
+  },
+  "hidden": true,
+  "result": {
+    "id": "minecraft:bucket"
+  }
+}

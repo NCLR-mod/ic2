@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "IPI",
+    "IPI"
+  ],
+  "key": {
+    "P": "ic2:rubber_planks",
+    "I": "minecraft:stick"
+  },
+  "result": {
+    "id": "ic2:rubber_fence_gate"
+  }
+}

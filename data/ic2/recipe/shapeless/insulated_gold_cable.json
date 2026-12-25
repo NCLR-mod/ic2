@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "ic2:rubber",
+    "ic2:gold_cable"
+  ],
+  "result": {
+    "id": "ic2:insulated_gold_cable"
+  }
+}

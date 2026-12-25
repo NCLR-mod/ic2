@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "RRR",
+    "AAA",
+    "RRR"
+  ],
+  "key": {
+    "R": "ic2:dense_iron_plate",
+    "A": {
+      "tag": "c:plutonium_ingots"
+    }
+  },
+  "group": "rtg_pellet",
+  "result": {
+    "id": "ic2:rtg_pellet"
+  }
+}

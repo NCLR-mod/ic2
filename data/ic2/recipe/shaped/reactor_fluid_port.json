@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "VVV",
+    "VCV",
+    "VVV"
+  ],
+  "key": {
+    "V": "ic2:reactor_vessel",
+    "C": "ic2:empty_cell"
+  },
+  "consuming": true,
+  "result": {
+    "id": "ic2:reactor_fluid_port"
+  }
+}
