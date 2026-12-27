@@ -543,6 +543,34 @@ impl BlockEntityPart for MachinePart {
         if !changed {
             *event.reply = BlockEntityTickReply::Unchanged;
         }
+        // Ambient machine / generator loop, rate-limited to once every 40 ticks.
+        if event.entity.data.get(7).copied().unwrap_or(0) != 0 {
+            if true {
+                if level.game_time(host).unwrap_or(0).rem_euclid(40) == 0 {
+                    let sound = match bare.as_str() {
+                        "macerator" | "advanced_macerator" => Some("ic2:machine.macerator.operate"),
+                        "compressor" => Some("ic2:machine.compressor.operate"),
+                        "extractor" => Some("ic2:machine.extractor.operate"),
+                        "recycler" => Some("ic2:machine.recycler.operate"),
+                        "electric_furnace" => Some("ic2:machine.furnace.electric.loop"),
+                        "induction_furnace" => Some("ic2:machine.furnace.induction.loop"),
+                        b if b.contains("generator") => Some("ic2:generator.generator.loop"),
+                        "nuclear_reactor" | "nuke" | "classic_nuke" => Some("ic2:generator.nuclear.loop"),
+                        _ => None,
+                    };
+                    if let Some(snd) = sound {
+                        let _ = level.play_sound(
+                            host,
+                            snd,
+                            [pos[0] as f64 + 0.5, pos[1] as f64 + 0.5, pos[2] as f64 + 0.5],
+                            SoundSource::Blocks,
+                            0.4,
+                            1.0,
+                        );
+                    }
+                }
+            }
+        }
     }
 
     fn screen(&self, _host: &dyn Host, event: &mut ScreenEvent<'_>) -> Option<Screen> {
@@ -552,10 +580,11 @@ impl BlockEntityPart for MachinePart {
             return None;
         }
         let slot = |x: f32, y: f32| Some(ScreenSlot { position: [x, y], no_item_icon: None });
+        let is_reactor = matches!(bare.as_str(), "nuclear_reactor" | "nuke" | "classic_nuke");
         let width = 190.0;
-        let height = 196.0;
-        let inventory_y = 116.0;
-        let mut slots: Vec<Option<ScreenSlot>> = vec![None; 5];
+        let height = if is_reactor { 252.0 } else { 196.0 };
+        let inventory_y = if is_reactor { 156.0 } else { 116.0 };
+        let mut slots: Vec<Option<ScreenSlot>> = if is_reactor { vec![None; 36] } else { vec![None; 5] };
         if is_tank_block(&bare) {
             // Tanks show only the fluid gauge.
         } else if is_plain_container(&bare) {
@@ -567,16 +596,20 @@ impl BlockEntityPart for MachinePart {
                 slots[i] = slot(20.0 + col as f32 * 18.0, 20.0 + row as f32 * 18.0);
             }
         } else if spec.kind == K_PROCESSING {
+            // Slots 0-1 inputs, 2-4 outputs, 5-8 upgrade slots.
+            slots = vec![None; 9];
             slots[0] = slot(26.0, 24.0);
             slots[1] = slot(26.0, 48.0);
             slots[2] = slot(98.0, 20.0);
             slots[3] = slot(118.0, 20.0);
             slots[4] = slot(138.0, 20.0);
+            for i in 5..9 {
+                slots[i] = slot(152.0, 8.0 + (i - 5) as f32 * 18.0);
+            }
         } else if spec.kind == K_GENERATOR {
-            if bare == "nuclear_reactor" || bare == "nuke" || bare == "classic_nuke" {
-                slots[0] = slot(26.0, 24.0);
-                for i in 1..5 {
-                    slots[i] = slot(26.0 + (i - 1) as f32 * 22.0, 54.0);
+            if is_reactor {
+                for i in 0..36 {
+                    slots[i] = slot(34.0 + (i % 6) as f32 * 20.0, 20.0 + (i / 6) as f32 * 20.0);
                 }
             } else if generator_has_fuel_slot(&bare) {
                 slots[0] = slot(26.0, 32.0);
@@ -608,7 +641,8 @@ impl BlockEntityPart for MachinePart {
         let progress = get(0).clamp(0, 1000) as u32;
         let energy = combine_u32(get(1), get(2));
         let capacity = combine_u32(get(3), get(4));
-        let mode = get(6).clamp(0, 2) as u32;
+        let mode = get(6);
+        let is_reactor_draw = matches!(bare.as_str(), "nuclear_reactor" | "nuke" | "classic_nuke");
         let active = get(7) != 0;
         let fluid_amount = combine_u32(get(8), get(9));
         let fluid_cap = combine_u32(get(10), get(11));
@@ -627,7 +661,13 @@ impl BlockEntityPart for MachinePart {
             return;
         }
 
-        if spec.kind == K_PROCESSING {
+        if is_reactor_draw {
+            let heat_pct = (mode.clamp(0, 255) as f32 / 255.0 * 100.0) as u32;
+            event.draw.fill([ox + 34.0, oy + 142.0, 120.0, 8.0], 0xFF303030);
+            event.draw.fill([ox + 34.0, oy + 142.0, 120.0 * (mode.clamp(0, 255) as f32 / 255.0), 8.0],
+                if heat_pct > 75 { 0xFFD93F3F } else if heat_pct > 40 { 0xFFE3B341 } else { 0xFF39D353 });
+            event.draw.text(&format!("Hull heat: {heat_pct}%"), [ox + 34.0, oy + 152.0], 0xFF203040, false);
+        } else if spec.kind == K_PROCESSING {
             event.draw.fill([ox + 48.0, oy + 34.0, 44.0, 10.0], 0xFF404040);
             let w = 44.0 * (progress as f32 / 1000.0).clamp(0.0, 1.0);
             event.draw.fill([ox + 48.0, oy + 34.0, w, 10.0], 0xFFFF8C00);

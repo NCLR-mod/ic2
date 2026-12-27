@@ -7,6 +7,9 @@ mod machine;
 mod machine_blocks;
 mod machine_recipes;
 mod processing;
+mod reactor;
+mod equipment;
+mod crops;
 mod storage;
 
 use machine::MachinePart;
@@ -22,6 +25,13 @@ impl Hooks for Mod {
         let names: Vec<&str> = BLOCK_SPECS.iter().map(|s| s.name).collect();
         let kind = r.block_entity_type("machine").blocks(&names).build();
         let _ = r.block_entity_part(&kind, MachinePart);
+
+        // Crop blocks and crop sticks share one block entity that stores the
+        // genotype, growth state and cross-breeding data.
+        let mut crop_names: Vec<&str> = CROP_MAX_AGE.iter().map(|(n, _)| *n).collect();
+        crop_names.push("crop_stick");
+        let crop_kind = r.block_entity_type("crop").blocks(&crop_names).build();
+        let _ = r.block_entity_part(&crop_kind, crops::CropPart);
 
         for spec in BLOCK_SPECS {
             let block = r.block_key(&format!("ic2:{}", spec.name));
@@ -98,7 +108,7 @@ impl Hooks for Mod {
                     },
                     _ => ModEnergyBuffer {
                         capacity: spec.capacity.min(i32::MAX as u32) as i32,
-                        max_insert: 128,
+                        max_insert: spec.rate.min(2048) as i32,
                         max_extract: 0,
                         insert_faces: [true; 6],
                         extract_faces: [false; 6],
@@ -108,6 +118,20 @@ impl Hooks for Mod {
             };
             r.block_energy(&block, buffer);
         }
+    }
+
+    fn player_tick_post(&self, host: HostSide, event: &mut PlayerTickPostEvent) {
+        if let HostSide::Server(h) = host {
+            equipment::on_player_tick(h, event.player);
+        }
+    }
+
+    fn right_click_block(&self, host: HostSide, event: &mut RightClickBlockEvent<'_>) -> Flow {
+        equipment::on_right_click_block(host, event)
+    }
+
+    fn block_drops(&self, level: &dyn LevelHost, event: &mut BlockDropsEvent<'_>) -> Flow {
+        crops::on_block_drops(level, event)
     }
 
     fn add_pack_finders(&self, _host: HostSide<'_>, event: &mut AddPackFindersEvent<'_>) {

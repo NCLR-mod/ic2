@@ -190,6 +190,19 @@ fn tick_generic(
     let was_active = event.entity.data.get(7).copied().unwrap_or(0) != 0;
     let mut active = false;
 
+    if event.entity.items.len() == 5 {
+        let mut ext = event.entity.items.clone();
+        ext.resize(9, None);
+        event.entity.items = ext;
+        changed = true;
+    }
+    let overclockers = if event.entity.items.len() >= 9 {
+        (5..9)
+            .filter(|&i| slot_item_id(host, &event.entity.items, i).as_deref() == Some("ic2:overclocker_upgrade"))
+            .count() as u32
+    } else {
+        0
+    };
     if event.entity.items.len() >= 5 {
         let mut items = event.entity.items.clone();
         let water_avail = if need_water {
@@ -219,7 +232,7 @@ fn tick_generic(
                             == recipe.req as u32;
                     }
                     if fits {
-                        let cost = recipe.eu as u32;
+                        let cost = recipe.eu as u32 * (1u32 << overclockers.min(4));
                         if energy >= cost {
                             energy -= cost;
                             active = true;
@@ -227,6 +240,7 @@ fn tick_generic(
                             if bare.contains("induction_furnace") {
                                 step = step.saturating_mul(2);
                             }
+                            step = step.saturating_mul(1u32 << overclockers.min(4));
                             progress = progress.saturating_add(step);
                             if progress >= 1000 {
                                 let mut ok = true;

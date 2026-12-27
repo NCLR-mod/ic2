@@ -1,6 +1,6 @@
 id = "ic2"
 name = "IndustrialCraft 2"
-version = "2.9.40-horizon.5"
+version = "2.9.40-horizon.6"
 description = "IndustrialCraft 2 (Fabric 1.19.2) ported to Horizon: machines with custom GUI and processing logic, generators, storage, an EU cable network, rubber trees, resources, recipes and world generation."
 authors = ["IC2 Team (original); Horizon port"]
 license = "IC2"

@@ -136,6 +136,11 @@ pub fn fluid_from_container(id: &str) -> Option<(&'static str, &'static str, u32
         "ic2:electrolyzed_water_cell" => ("ic2:electrolyzed_water", "ic2:empty_cell", 1000),
         "ic2:reactor_coolant_cell" => ("ic2:coolant", "ic2:empty_cell", 1000),
         "ic2:filled_fuel_can" => ("ic2:fuel", "ic2:empty_fuel_can", 1000),
+        "ic2:compressed_air_cell" => ("ic2:compressed_air", "ic2:empty_cell", 1000),
+        "ic2:air_cell" => ("ic2:air", "ic2:empty_cell", 1000),
+        "ic2:bio_cell" => ("ic2:biogas", "ic2:empty_cell", 1000),
+        "ic2:hydration_cell" => ("minecraft:water", "ic2:empty_cell", 1000),
+        "ic2:coalfuel_cell" => ("ic2:coalfuel", "ic2:empty_cell", 1000),
         _ => return None,
     })
 }
@@ -169,8 +174,22 @@ pub fn container_for_fluid(fluid: &str, empty_id: &str) -> Option<&'static str> 
             "ic2:electrolyzed_water" => "ic2:electrolyzed_water_cell",
             "ic2:coolant" => "ic2:reactor_coolant_cell",
             "ic2:fuel" => "ic2:filled_fuel_can",
+            "ic2:compressed_air" => "ic2:compressed_air_cell",
+            "ic2:air" => "ic2:air_cell",
+            "ic2:biogas" => "ic2:bio_cell",
             _ => return None,
         });
     }
     None
 } 
+
+/// Water -> steam expansion ratio (1 mB of water boils into 100 mB of steam).
+pub const STEAM_PER_WATER: u32 = 100;
+/// EU yielded per mB of steam / superheated steam in a steam turbine stage.
+pub fn eu_per_steam_mb(fluid: &str) -> Option<u32> {
+    match fluid {
+        "ic2:steam" => Some(1),             // 100 mB steam -> 100 EU
+        "ic2:superheated_steam" => Some(2), // superheated carries twice the work
+        _ => None,
+    }
+}

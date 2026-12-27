@@ -199,163 +199,7 @@ pub fn tick(
 
     // ---------------- nuclear reactors ----------------
     if bare == "nuclear_reactor" || bare == "nuke" || bare == "classic_nuke" {
-        // Multi-block structure: surrounding reactor parts improve output and heat capacity.
-        let mut vessels = 0u32;
-        let mut water_cooling = 0u32;
-        for dx in -1..=1 {
-            for dy in -1..=1 {
-                for dz in -1..=1 {
-                    if dx == 0 && dy == 0 && dz == 0 {
-                        continue;
-                    }
-                    let npos = [pos[0] + dx, pos[1] + dy, pos[2] + dz];
-                    let Some(nb) = bare_at(host, level, npos) else { continue };
-                    if reactor_part_name(&nb) {
-                        vessels += 1;
-                    }
-                    if nb == "reactor_fluid_port" {
-                        if let Some(be) = host.block_entity(level, npos) {
-                            if let Some(mut data) = neighbor_nbt(host, level, npos) {
-                                let (held, amt) = fluid::read_tank(&data, 0);
-                                if held.as_deref() == Some("minecraft:water") && amt >= 1 {
-                                    let take = amt.min(8);
-                                    let id = if amt == take { None } else { Some("minecraft:water") };
-                                    if fluid::write_tank(&mut data, 0, 1, id, amt - take) {
-                                        let _ = be.merge_data(host, data);
-                                    }
-                                    water_cooling = water_cooling.saturating_add(take * 50);
-                                    changed = true;
-                                }
-                            }
-                        }
-                    }
-                }
-            }
-        }
-        let mut max_heat = 10_000u32 + vessels.min(26) * 1_500;
-        let mut cooling = 1u32 + vessels.min(26) + water_cooling;
-        let mut heat = read_int(&event.entity.nbt, "heat").max(0) as u32;
-
-        // Component slots 1..4: vents, exchangers, coolant cells and plating.
-        if event.entity.items.len() >= 5 {
-            let mut items = event.entity.items.clone();
-            for i in 1..5 {
-                let id = slot_item_id(host, &items, i);
-                let Some(id) = id else { continue };
-                if id == "ic2:reactor_coolant_cell"
-                    || id == "ic2:triple_reactor_coolant_cell"
-                    || id == "ic2:sextuple_reactor_coolant_cell"
-                {
-                    if let Some(capacity) = coolant_capacity(&id) {
-                        if let Some(Some(stack)) = items.get_mut(i) {
-                            let stored = stack_custom_int(stack, "reactor_heat").max(0) as u32;
-                            let absorb = (capacity - stored).min(heat.min(40));
-                            if absorb > 0 {
-                                let new = stored + absorb;
-                                set_stack_custom_int(stack, "reactor_heat", new as i32);
-                                cooling = cooling.saturating_add(absorb);
-                                changed = true;
-                                if new >= capacity {
-                                    take_from_slot(&mut items, i, 1);
-                                }
-                            }
-                        }
-                    }
-                } else if let Some(bonus) = {
-                    let b = plating_bonus(&id);
-                    if b > 0 { Some(b) } else { None }
-                } {
-                    max_heat = max_heat.saturating_add(bonus);
-                } else {
-                    cooling = cooling.saturating_add(vent_cooling(&id));
-                }
-            }
-            event.entity.items = items;
-        }
-
-        let mut burn = read_int(&event.entity.nbt, "burn").max(0) as u32;
-        let burn_max = read_int(&event.entity.nbt, "burn_max").max(1) as u32;
-        let mut rod_rate = read_int(&event.entity.nbt, "rod_rate").max(0) as u32;
-        if burn == 0 && event.entity.items.len() >= 5 {
-            if let Some(id) = slot_item_id(host, &event.entity.items, 0) {
-                let info = match id.as_str() {
-                    "ic2:uranium_fuel_rod" => Some((20000u32, 20u32)),
-                    "ic2:dual_uranium_fuel_rod" => Some((40000, 40)),
-                    "ic2:quad_uranium_fuel_rod" => Some((80000, 80)),
-                    "ic2:mox_fuel_rod" => Some((20000, 40)),
-                    "ic2:dual_mox_fuel_rod" => Some((40000, 80)),
-                    "ic2:quad_mox_fuel_rod" => Some((80000, 160)),
-                    "ic2:lithium_fuel_rod" | "ic2:tritium_fuel_rod" => Some((30000, 60)),
-                    _ => None,
-                };
-                if let Some((ticks, rate)) = info {
-                    let mut items = event.entity.items.clone();
-                    take_from_slot(&mut items, 0, 1);
-                    event.entity.items = items;
-                    burn = ticks;
-                    rod_rate = rate;
-                    changed |= write_string(&mut event.entity.nbt, "rod", &id);
-                    changed |= write_int(&mut event.entity.nbt, "burn_max", ticks as i32);
-                    changed = true;
-                }
-            }
-        }
-        if burn > 0 {
-            let out = rod_rate.max(spec.rate as u32) + vessels.min(26) * 2;
-            if add_energy(&mut energy, out, spec.capacity) {
-                burn -= 1;
-                active = true;
-                changed = true;
-                heat = heat.saturating_add((rod_rate / 4).max(3));
-                if burn == 0 {
-                    if let Some(rod_id) = read_string(&event.entity.nbt, "rod") {
-                        let depleted = match rod_id.as_str() {
-                            "ic2:uranium_fuel_rod" => Some("ic2:depleted_uranium_fuel_rod"),
-                            "ic2:dual_uranium_fuel_rod" => Some("ic2:depleted_dual_uranium_fuel_rod"),
-                            "ic2:quad_uranium_fuel_rod" => Some("ic2:depleted_quad_uranium_fuel_rod"),
-                            "ic2:mox_fuel_rod" => Some("ic2:depleted_mox_fuel_rod"),
-                            "ic2:dual_mox_fuel_rod" => Some("ic2:depleted_dual_mox_fuel_rod"),
-                            "ic2:quad_mox_fuel_rod" => Some("ic2:depleted_quad_mox_fuel_rod"),
-                            "ic2:lithium_fuel_rod" | "ic2:tritium_fuel_rod" => {
-                                Some("ic2:depleted_isotope_fuel_rod")
-                            }
-                            _ => None,
-                        };
-                        if let Some(dep) = depleted {
-                            let mut items = event.entity.items.clone();
-                            insert_item_id(host, &mut items, 2, dep, 1);
-                            event.entity.items = items;
-                            changed |= write_string(&mut event.entity.nbt, "rod", "");
-                        }
-                    }
-                }
-                progress = (burn.saturating_mul(1000) / burn_max.max(1)).min(1000);
-            }
-        }
-        heat = heat.saturating_sub(cooling);
-        if heat >= max_heat {
-            let radius = if bare == "nuclear_reactor" { 8.0 } else { 14.0 };
-            let center = [pos[0] as f64 + 0.5, pos[1] as f64 + 0.5, pos[2] as f64 + 0.5];
-            let _ = level.explode(
-                host,
-                None,
-                center,
-                radius,
-                true,
-                ExplosionInteraction::Block,
-                ExplosionSettings::default(),
-            );
-            changed |= write_int(&mut event.entity.nbt, "heat", 0);
-            changed |= write_int(&mut event.entity.nbt, "burn", 0);
-            changed |= write_energy(&mut event.entity.nbt, 0);
-            return true;
-        }
-        mode = ((heat.min(max_heat) * 255) / max_heat.max(1)).min(255) as u8;
-        changed |= write_int(&mut event.entity.nbt, "heat", heat.min(i32::MAX as u32) as i32);
-        changed |= write_int(&mut event.entity.nbt, "burn", burn as i32);
-        changed |= write_int(&mut event.entity.nbt, "rod_rate", rod_rate as i32);
-        commit_gen(host, event, pos, bare, spec, was_active, progress, energy, mode, active, &mut changed);
-        return changed;
+        return crate::reactor::tick_reactor(host, event, level, pos, bare, spec);
     }
 
     // ---------------- solar / wind / water / geo / kinetic ----------------
@@ -468,6 +312,23 @@ pub fn tick(
         return changed;
     }
 
+    // ---------------- steam repressurizer ----------------
+    if bare == "steam_repressurizer" {
+        let mut steam = read_int(&event.entity.nbt, "steam").max(0) as u32;
+        let mut hot = read_int(&event.entity.nbt, "superheated_steam").max(0) as u32;
+        if steam >= 100 && energy >= 5 && hot <= 399_900 {
+            steam -= 100;
+            hot += 100;
+            energy -= 5;
+            active = true;
+            changed = true;
+            changed |= write_int(&mut event.entity.nbt, "steam", steam as i32);
+            changed |= write_int(&mut event.entity.nbt, "superheated_steam", hot as i32);
+        }
+        commit_gen(host, event, pos, bare, spec, was_active, 1000, energy, 0, active, &mut changed);
+        return changed;
+    }
+
     // ---------------- steam generator ----------------
     if bare == "steam_generator" {
         // Accept water buckets/cells from slot 0 as well as pipes.
@@ -491,13 +352,38 @@ pub fn tick(
                 }
             }
         }
+        // Exact fluid chain: 1 mB water -> 100 mB steam, then steam is
+        // consumed at 100 mB per operation to produce `spec.rate` EU/t.
+        let mut steam = read_int(&event.entity.nbt, "steam").max(0) as u32;
+        let mut hot = read_int(&event.entity.nbt, "superheated_steam").max(0) as u32;
         let (held, amt) = fluid::read_tank(&event.entity.nbt, 0);
-        if held.as_deref() == Some("minecraft:water") && amt >= 1 && energy < spec.capacity {
+        if held.as_deref() == Some("minecraft:water") && amt >= 1 && steam + hot <= 400_000 {
             let left = amt - 1;
             let id = if left == 0 { None } else { Some("minecraft:water") };
             changed |= fluid::write_tank(&mut event.entity.nbt, 0, 1, id, left);
-            changed |= add_energy(&mut energy, spec.rate as u32, spec.capacity);
+            steam += fluid::STEAM_PER_WATER;
             active = true;
+        }
+        if energy < spec.capacity {
+            // Superheated steam first: 100 mB -> 2x output, then plain steam.
+            let mut produced = 0u32;
+            if hot >= 100 {
+                hot -= 100;
+                produced = spec.rate as u32 * 2;
+            } else if steam >= 100 {
+                steam -= 100;
+                produced = spec.rate as u32;
+            }
+            if produced > 0 {
+                changed |= add_energy(&mut energy, produced, spec.capacity);
+                active = true;
+            }
+        }
+        if read_int(&event.entity.nbt, "steam").max(0) as u32 != steam {
+            changed |= write_int(&mut event.entity.nbt, "steam", steam as i32);
+        }
+        if read_int(&event.entity.nbt, "superheated_steam").max(0) as u32 != hot {
+            changed |= write_int(&mut event.entity.nbt, "superheated_steam", hot as i32);
         }
         let cap = tank_capacity(bare);
         let progress = if cap > 0 {
